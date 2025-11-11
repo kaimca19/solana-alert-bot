@@ -1,0 +1,9 @@
+{
+  "name": "solana-alert-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@solana/web3.js": "^1.95.1",
+    "node-fetch": "^3.3.2"
+  }
+}
